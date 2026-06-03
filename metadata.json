@@ -1,0 +1,6 @@
+{
+  "name": "Weather Dashboard",
+  "description": "Real-time weather dashboard featuring city search and detailed meteorological conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
